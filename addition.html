@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Addition Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>➕ Addition Quiz for Kids</header>
+
+    <div class="quiz-container">
+      <h2>Answer all 5 questions!</h2>
+
+      <div id="quizForm">
+        <div class="question">
+          <p>1. What is 2 + 1 ?</p>
+          <img
+            src="img/1.jpg"
+            alt="Question 1 Image"
+            class="question-image"
+          /><br />
+          <input type="radio" name="question1" value="false" /> A. 2<br />
+          <input type="radio" name="question1" value="true" /> B. 3<br />
+          <input type="radio" name="question1" value="false" /> C. 4<br />
+          <input type="radio" name="question1" value="false" /> D. 5<br />
+          <p id="q1-feedback" class="feedback"></p>
+        </div>
+
+        <div class="question">
+          <p>2. What is 4 + 2 ?</p>
+          <img
+            src="img/2.jpg"
+            alt="Question 2 Image"
+            class="question-image"
+          /><br />
+          <input type="radio" name="question2" value="false" /> A. 5<br />
+          <input type="radio" name="question2" value="true" /> B. 6<br />
+          <input type="radio" name="question2" value="false" /> C. 7<br />
+          <input type="radio" name="question2" value="false" /> D. 8<br />
+          <p id="q2-feedback" class="feedback"></p>
+        </div>
+
+        <div class="question">
+          <p>3. What is 3 + 3 ?</p>
+          <img
+            src="img/3.jpg"
+            alt="Question 3 Image"
+            class="question-image"
+          /><br />
+          <input type="radio" name="question3" value="false" /> A. 5<br />
+          <input type="radio" name="question3" value="true" /> B. 6<br />
+          <input type="radio" name="question3" value="false" /> C. 7<br />
+          <input type="radio" name="question3" value="false" /> D. 8<br />
+          <p id="q3-feedback" class="feedback"></p>
+        </div>
+
+        <div class="question">
+          <p>4. What is 5 + 2 ?</p>
+          <img
+            src="img/4.jpg"
+            alt="Question 4 Image"
+            class="question-image"
+          /><br />
+          <input type="radio" name="question4" value="false" /> A. 6<br />
+          <input type="radio" name="question4" value="true" /> B. 7<br />
+          <input type="radio" name="question4" value="false" /> C. 8<br />
+          <input type="radio" name="question4" value="false" /> D. 9<br />
+          <p id="q4-feedback" class="feedback"></p>
+        </div>
+
+        <div class="question">
+          <p>5. What is 1 + 4 ?</p>
+          <img
+            src="img/5.jpg"
+            alt="Question 5 Image"
+            class="question-image"
+          /><br />
+          <input type="radio" name="question5" value="false" /> A. 3<br />
+          <input type="radio" name="question5" value="false" /> B. 4<br />
+          <input type="radio" name="question5" value="true" /> C. 5<br />
+          <input type="radio" name="question5" value="false" /> D. 6<br />
+          <p id="q5-feedback" class="feedback"></p>
+        </div>
+
+        <div class="question">
+          <p>6. What is 6 + 3 ?</p>
+          <img
+            src="img/6.jpg"
+            alt="Question 6 Image"
+            class="question-image"
+          /><br />
+          <input type="radio" name="question6" value="false" /> A. 8<br />
+          <input type="radio" name="question6" value="true" /> B. 9<br />
+          <input type="radio" name="question6" value="false" /> C. 10<br />
+          <input type="radio" name="question6" value="false" /> D. 11<br />
+          <p id="q6-feedback" class="feedback"></p>
+        </div>
+
+        <button type="button" onclick="checkAnswers()">Check Answers</button>
+        <button type="button" onclick="resetQuiz()">Reset</button>
+        <button type="button" onclick="location.href='index.html'">
+          Back to Home
+        </button>
+      </div>
+
+      <div id="result"></div>
+    </div>
+
+    <footer>
+      &copy; 2025 Math Learning Website | Created by Haryth, Izwan, Aiman
+    </footer>
+    <script src="addition.js"></script>
+  </body>
+</html>

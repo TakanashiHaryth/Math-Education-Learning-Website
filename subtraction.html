@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subtraction Quiz</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>➖ Subtraction Quiz for Kids</header>
+
+    <div class="quiz-container">
+      <h2>Answer all 5 questions!</h2>
+
+      <div id="quizForm">
+        <div class="question">
+          <p>1. What is 8 - 2 ?</p>
+          <img src="img/7.jpg" alt="Question 1 Image" class="question-image" /><br />
+          <input type="radio" name="question1" value="false" /> A. 2<br>
+          <input type="radio" name="question1" value="false" /> B. 5<br>
+          <input type="radio" name="question1" value="false" /> C. 4<br>
+          <input type="radio" name="question1" value="true" /> D. 6<br>
+          <p id="q1-feedback" class="feedback"></p>
+        </div>
+
+        <div class="question">
+          <p>2. What is 3 - 2 ?</p>
+          <img src="img/8.jpg" alt="Question 2 Image" class="question-image" /><br />
+          <input type="radio" name="question2" value="false" /> A. 5<br>
+          <input type="radio" name="question2" value="true" /> B. 1<br>
+          <input type="radio" name="question2" value="false" /> C. 2<br>
+          <input type="radio" name="question2" value="false" /> D. 8<br>
+          <p id="q2-feedback" class="feedback"></p>
+        </div>
+
+        <div class="question">
+          <p>3. What is 6 - 1 ?</p>
+          <img src="img/9.jpg" alt="Question 3 Image" class="question-image" /><br />
+          <input type="radio" name="question3" value="true" /> A. 5<br>
+          <input type="radio" name="question3" value="false" /> B. 6<br>
+          <input type="radio" name="question3" value="false" /> C. 7<br>
+          <input type="radio" name="question3" value="false" /> D. 8<br>
+          <p id="q3-feedback" class="feedback"></p>
+        </div>
+
+        <div class="question">
+          <p>4. What is 8 - 6 ?</p>
+          <img src="img/10.jpg" alt="Question 4 Image" class="question-image" /><br />
+          <label><input type="radio" name="question4" value="false" /> A. 6<br>
+          <input type="radio" name="question4" value="false" /> B. 7<br>
+          <input type="radio" name="question4" value="false" /> C. 8<br>
+          <input type="radio" name="question4" value="true" /> D. 2<br>
+          <p id="q4-feedback" class="feedback"></p>
+        </div>
+
+        <div class="question">
+          <p>5. What is 7 - 4 ?</p>
+          <img src="img/11.jpg" alt="Question 5 Image" class="question-image" /><br />
+          <input type="radio" name="question5" value="true" /> A. 3<br>
+          <input type="radio" name="question5" value="false" /> B. 4<br>
+          <input type="radio" name="question5" value="false" /> C. 5<br>
+          <input type="radio" name="question5" value="false" /> D. 6<br>
+          <p id="q5-feedback" class="feedback"></p>
+        </div>
+
+        <div class="question">
+          <p>6. What is 5 - 3 ?</p>
+          <img src="img/12.jpg" alt="Question 6 Image" class="question-image" /><br />
+          <input type="radio" name="question6" value="false" /> A. 1<br>
+          <input type="radio" name="question6" value="true" /> B. 2<br>
+          <input type="radio" name="question6" value="false" /> C. 3<br>
+          <input type="radio" name="question6" value="false" /> D. 4<br>
+          <p id="q6-feedback" class="feedback"></p>
+
+        <button type="button" onclick="checkAnswers()">Check Answers</button>
+        <button type="button" onclick="resetQuiz()">Reset</button>
+        <button type="button" onclick="location.href='index.html'">Back to Home</button>
+      </div>
+
+      <div id="result"></div>
+    </div>
+
+    <footer>
+      &copy; 2025 Math Learning Website | Created by Haryth, Izwan, Aiman
+    </footer>
+    <script src="subtraction.js"></script>
+  </body>
+</html>
